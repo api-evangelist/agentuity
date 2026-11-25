@@ -95,11 +95,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Agentuity Trust Center](https://apis.io/security/agentuity/agentuity-trust-center/)
 - [Agentuity Vulnerability Disclosure](https://apis.io/security/agentuity/agentuity-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Agentuity Plans Pricing](https://apis.io/plans/agentuity/agentuity-plans-pricing/)
+- [Agentuity Price Estimates](https://apis.io/plans/agentuity/agentuity-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Agentuity Finops](https://apis.io/finops/agentuity/agentuity-finops/)
 
 ## Where to find this API
 
@@ -120,18 +127,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.3** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 36.8 |
-| Developer ergonomics | 69.0 |
-| Access clarity | 78.9 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 66.7 |
+| Access clarity | 87.2 |
 
-**Agent readiness 23.4** — agent-aware
+**Agent readiness 22.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,6 +163,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
